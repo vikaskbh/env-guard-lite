@@ -1,0 +1,32 @@
+{
+  "name": "env-guard-lite",
+  "version": "0.1.0",
+  "description": "Minimal runtime validator for process.env that fails fast at application startup",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    }
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "env",
+    "environment",
+    "variables",
+    "config",
+    "validation",
+    "node"
+  ],
+  "license": "MIT",
+  "author": "",
+  "engines": {
+    "node": ">=18"
+  }
+}
+
